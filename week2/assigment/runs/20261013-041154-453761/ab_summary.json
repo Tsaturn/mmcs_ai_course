@@ -1,0 +1,40 @@
+{
+  "short": {
+    "label": "short",
+    "runs": 30,
+    "pass_at_1": 1.0,
+    "pass3": 1.0,
+    "selection_accuracy": 1.0,
+    "wilson_95": [
+      0.8865,
+      1
+    ],
+    "mean_input_tokens": 873.93,
+    "mean_output_tokens": 151.9,
+    "mean_total_tokens": 1025.83,
+    "mean_cost_rub": 0.094225,
+    "mean_steps": 2.2
+  },
+  "full": {
+    "label": "full",
+    "runs": 30,
+    "pass_at_1": 1.0,
+    "pass3": 1.0,
+    "selection_accuracy": 1.0,
+    "wilson_95": [
+      0.8865,
+      1
+    ],
+    "mean_input_tokens": 1423.1,
+    "mean_output_tokens": 122.33,
+    "mean_total_tokens": 1545.43,
+    "mean_cost_rub": 0.108323,
+    "mean_steps": 2.1
+  },
+  "comparison": {
+    "accuracy_delta_full_minus_short": 0.0,
+    "mean_cost_delta_rub_per_run": 0.014098,
+    "extra_rub_per_additional_correct": null,
+    "interpretation": "Descriptions paid off on accuracy if delta > 0; judge whether the gain is worth extra cost. Repeat more trials for stronger evidence."
+  }
+}

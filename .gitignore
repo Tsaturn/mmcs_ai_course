@@ -1,0 +1,10 @@
+# Personal configuration and Python build/runtime files (all weeks).
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/

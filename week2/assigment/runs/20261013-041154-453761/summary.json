@@ -1,0 +1,18 @@
+{
+  "main": {
+    "label": "main_full",
+    "runs": 30,
+    "pass_at_1": 1.0,
+    "pass3": 1.0,
+    "selection_accuracy": 1.0,
+    "wilson_95": [
+      0.8865,
+      1
+    ],
+    "mean_input_tokens": 1423.1,
+    "mean_output_tokens": 133.83,
+    "mean_total_tokens": 1556.93,
+    "mean_cost_rub": 0.112473,
+    "mean_steps": 2.1
+  }
+}

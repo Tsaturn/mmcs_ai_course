@@ -1,0 +1,12 @@
+[project]
+name = "agent-tools-assignment"
+version = "0.1.0"
+description = "Minimal tool-calling agent loop and evaluation scaffold"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.40.0",
+  "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+dev-dependencies = []
