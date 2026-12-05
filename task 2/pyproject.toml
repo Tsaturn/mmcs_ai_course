@@ -1,0 +1,18 @@
+[project]
+name = "mmcs-task-two"
+version = "0.1.0"
+description = "Multi-user restaurant discovery MVP with Google ADK, SSE and Qdrant"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115", "uvicorn>=0.30", "google-adk[db]>=1.22,<3",
+  "litellm>=1.84", "openai>=1.50", "qdrant-client>=1.12",
+  "aiosqlite>=0.20", "python-dotenv>=1.0", "email-validator>=2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "pytest-asyncio>=0.24", "httpx>=0.27"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
