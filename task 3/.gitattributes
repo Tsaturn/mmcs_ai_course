@@ -1,0 +1,5 @@
+# Preserve bytes used by the recorded dataset/scorer SHA256 checks.
+data/*.jsonl -text whitespace=cr-at-eol
+lab3/evaluate.py -text whitespace=cr-at-eol
+adapters/aligned/adapter_config.json -text whitespace=cr-at-eol
+adapters/aligned/*.safetensors -text

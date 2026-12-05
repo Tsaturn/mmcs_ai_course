@@ -1,0 +1,15 @@
+.venv/
+.runtime/
+models/
+adapters/*
+!adapters/aligned/
+adapters/aligned/*
+!adapters/aligned/adapter_model.safetensors
+!adapters/aligned/adapter_config.json
+!adapters/aligned/README.md
+!adapters/aligned/SHA256SUMS
+!adapters/aligned/LICENSE
+__pycache__/
+.pytest_cache/
+.env
+*.pyc

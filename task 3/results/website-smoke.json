@@ -1,0 +1,486 @@
+[
+  {
+    "question": "Что ты умеешь?",
+    "passed": true,
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "turn_id": "f3542c655bce48d2954e1bf16bfa3f4d",
+          "chat_id": "c9a75ef4fe484f0481e092f89e819f9b"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Запрос принят. Подключаю помощника",
+          "stage": "queued"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Смотрю запрос и предыдущие сообщения",
+          "stage": "context"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Показываю, чем могу помочь",
+          "stage": "tool",
+          "tool": "describe_capabilities"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Результат получен. Сопоставляю с вашим запросом",
+          "stage": "result"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "text": "- Искать места в Ростове-на-Дону по смыслу запроса, названию, типу и доступным сведениям.\n- Уточнять адрес, часы работы и другие сведения, если они есть в каталоге.\n- Считать места в доступном каталоге, в том числе по типу или кухне.\n- Находить ближайшие места к указанным вами координатам и показывать расстояние по прямой.\n- Учитывать предыдущие сообщения в текущем диалоге и уточнять результаты поиска."
+        }
+      },
+      {
+        "event": "answer",
+        "data": {
+          "text": "- Искать места в Ростове-на-Дону по смыслу запроса, названию, типу и доступным сведениям.\n- Уточнять адрес, часы работы и другие сведения, если они есть в каталоге.\n- Считать места в доступном каталоге, в том числе по типу или кухне.\n- Находить ближайшие места к указанным вами координатам и показывать расстояние по прямой.\n- Учитывать предыдущие сообщения в текущем диалоге и уточнять результаты поиска.",
+          "input_tokens": 2964,
+          "output_tokens": 155
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "ok": true,
+          "turn_id": "f3542c655bce48d2954e1bf16bfa3f4d",
+          "message_id": "14bcb8190f274a0ca22c8c2232b809ad"
+        }
+      }
+    ]
+  },
+  {
+    "question": "Сколько почтовых отделений в Ростове?",
+    "passed": true,
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "turn_id": "50c1aa4b14704c7eb826fe71cfce9dab",
+          "chat_id": "6477f95b4a5c4f26a30ef020be083ab9"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Запрос принят. Подключаю помощника",
+          "stage": "queued"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Смотрю запрос и предыдущие сообщения",
+          "stage": "context"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Считаю места в каталоге",
+          "stage": "tool",
+          "tool": "count_places"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Результат получен. Сопоставляю с вашим запросом",
+          "stage": "result"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "text": "39."
+        }
+      },
+      {
+        "event": "answer",
+        "data": {
+          "text": "39.",
+          "input_tokens": 2731,
+          "output_tokens": 25
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "ok": true,
+          "turn_id": "50c1aa4b14704c7eb826fe71cfce9dab",
+          "message_id": "b34fb64662344716b61421cb68ed74a0"
+        }
+      }
+    ]
+  },
+  {
+    "question": "Найди аптеки в Ростове",
+    "passed": true,
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "turn_id": "4115d7cd14c741baadacf7afb2131ff7",
+          "chat_id": "61dde91b333741e19be2415a2949e5ec"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Запрос принят. Подключаю помощника",
+          "stage": "queued"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Смотрю запрос и предыдущие сообщения",
+          "stage": "context"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Ищу места и проверяю соответствие вашему запросу",
+          "stage": "tool",
+          "tool": "semantic_search"
+        }
+      },
+      {
+        "event": "places",
+        "data": {
+          "places": [
+            {
+              "id": "osm-way-255822054",
+              "osm_type": "way",
+              "category": "amenity",
+              "kind": "pharmacy",
+              "name": "Ригла",
+              "brand": null,
+              "street": "проспект Михаила Нагибина 32/2",
+              "housenumber": "32/2",
+              "hours": null,
+              "is_24_7": null,
+              "cuisine": "Аптека",
+              "internet": null,
+              "wheelchair": null,
+              "outdoor_seating": null,
+              "takeaway": null,
+              "phone": null,
+              "website": null,
+              "lat": 47.2592849,
+              "lon": 39.7187062,
+              "source_url": "https://www.openstreetmap.org/way/255822054",
+              "kind_label": "Аптека",
+              "cuisine_raw": null,
+              "features": [],
+              "description": "",
+              "price": null,
+              "rating": null,
+              "menu": [],
+              "emoji": "📍",
+              "color": "sage",
+              "score": 0.5257,
+              "relevance_basis": "type=pharmacy, name=Ригла, street=проспект Михаила Нагибина 32/2"
+            },
+            {
+              "id": "osm-way-441683764",
+              "osm_type": "way",
+              "category": "amenity",
+              "kind": "pharmacy",
+              "name": "Целитель",
+              "brand": null,
+              "street": "Ростовская улица 56А",
+              "housenumber": "56А",
+              "hours": "08:00-23:00",
+              "is_24_7": 0,
+              "cuisine": "Аптека",
+              "internet": null,
+              "wheelchair": null,
+              "outdoor_seating": null,
+              "takeaway": null,
+              "phone": "+7 (86349) 2-39-68",
+              "website": null,
+              "lat": 47.276897,
+              "lon": 39.5139941,
+              "source_url": "https://www.openstreetmap.org/way/441683764",
+              "kind_label": "Аптека",
+              "cuisine_raw": null,
+              "features": [],
+              "description": "",
+              "price": null,
+              "rating": null,
+              "menu": [],
+              "emoji": "📍",
+              "color": "sage",
+              "score": 0.5576,
+              "relevance_basis": "type=pharmacy, name=Целитель, street=Ростовская улица 56А, hours=08:00-23:00"
+            },
+            {
+              "id": "osm-way-358492872",
+              "osm_type": "way",
+              "category": "amenity",
+              "kind": "pharmacy",
+              "name": "Социальная аптека",
+              "brand": null,
+              "street": "Ростовская улица 10В",
+              "housenumber": "10В",
+              "hours": "08:00-21:00",
+              "is_24_7": 0,
+              "cuisine": "Аптека",
+              "internet": null,
+              "wheelchair": null,
+              "outdoor_seating": null,
+              "takeaway": null,
+              "phone": null,
+              "website": null,
+              "lat": 47.2804452,
+              "lon": 39.5024578,
+              "source_url": "https://www.openstreetmap.org/way/358492872",
+              "kind_label": "Аптека",
+              "cuisine_raw": null,
+              "features": [],
+              "description": "",
+              "price": null,
+              "rating": null,
+              "menu": [],
+              "emoji": "📍",
+              "color": "sage",
+              "score": 0.6148,
+              "relevance_basis": "type=pharmacy, name=Социальная аптека, street=Ростовская улица 10В, hours=08:00-21:00"
+            },
+            {
+              "id": "osm-node-2093503185",
+              "osm_type": "node",
+              "category": "amenity",
+              "kind": "pharmacy",
+              "name": "Дешевая Аптека",
+              "brand": "ООО \"ДФРС\"",
+              "street": "проспект Стачки 235",
+              "housenumber": "235",
+              "hours": "8:00-21:00",
+              "is_24_7": 0,
+              "cuisine": "Аптека",
+              "internet": null,
+              "wheelchair": null,
+              "outdoor_seating": null,
+              "takeaway": null,
+              "phone": null,
+              "website": null,
+              "lat": 47.211474,
+              "lon": 39.6180135,
+              "source_url": "https://www.openstreetmap.org/node/2093503185",
+              "kind_label": "Аптека",
+              "cuisine_raw": null,
+              "features": [],
+              "description": "",
+              "price": null,
+              "rating": null,
+              "menu": [],
+              "emoji": "📍",
+              "color": "sage",
+              "score": 0.5216,
+              "relevance_basis": "type=pharmacy, name=Дешевая Аптека, street=проспект Стачки 235, hours=8:00-21:00"
+            }
+          ],
+          "replace": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Результат получен. Сопоставляю с вашим запросом",
+          "stage": "result"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "text": "Ригла — Аптека, проспект Михаила Нагибина 32/2; Целитель — Ростовская улица 56А; Социальная аптека — Ростовская улица 10В; Дешевая Аптека — проспект Стачки 235."
+        }
+      },
+      {
+        "event": "answer",
+        "data": {
+          "text": "Ригла — Аптека, проспект Михаила Нагибина 32/2; Целитель — Ростовская улица 56А; Социальная аптека — Ростовская улица 10В; Дешевая Аптека — проспект Стачки 235.",
+          "input_tokens": 3661,
+          "output_tokens": 121
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "ok": true,
+          "turn_id": "4115d7cd14c741baadacf7afb2131ff7",
+          "message_id": "e37cda0087a3426c97df82c25c8e862f"
+        }
+      }
+    ]
+  },
+  {
+    "question": "Какой адрес у первого?",
+    "passed": true,
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "turn_id": "711a88b9aa2449fa80c6826198139431",
+          "chat_id": "61dde91b333741e19be2415a2949e5ec"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Запрос принят. Подключаю помощника",
+          "stage": "queued"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Смотрю запрос и предыдущие сообщения",
+          "stage": "context"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Уточняю сведения о месте",
+          "stage": "tool",
+          "tool": "get_place_details"
+        }
+      },
+      {
+        "event": "places",
+        "data": {
+          "places": [
+            {
+              "id": "osm-way-255822054",
+              "osm_type": "way",
+              "category": "amenity",
+              "kind": "pharmacy",
+              "name": "Ригла",
+              "brand": null,
+              "street": "проспект Михаила Нагибина 32/2",
+              "housenumber": "32/2",
+              "hours": null,
+              "is_24_7": null,
+              "cuisine": "Аптека",
+              "internet": null,
+              "wheelchair": null,
+              "outdoor_seating": null,
+              "takeaway": null,
+              "phone": null,
+              "website": null,
+              "lat": 47.2592849,
+              "lon": 39.7187062,
+              "source_url": "https://www.openstreetmap.org/way/255822054",
+              "kind_label": "Аптека",
+              "cuisine_raw": null,
+              "features": [],
+              "description": "",
+              "price": null,
+              "rating": null,
+              "menu": [],
+              "emoji": "📍",
+              "color": "sage"
+            }
+          ],
+          "replace": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Результат получен. Сопоставляю с вашим запросом",
+          "stage": "result"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "text": "Ригла — проспект Михаила Нагибина 32/2."
+        }
+      },
+      {
+        "event": "answer",
+        "data": {
+          "text": "Ригла — проспект Михаила Нагибина 32/2.",
+          "input_tokens": 5114,
+          "output_tokens": 57
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "ok": true,
+          "turn_id": "711a88b9aa2449fa80c6826198139431",
+          "message_id": "1d9268984d2f4d50abc1ef549b5d809e"
+        }
+      }
+    ]
+  },
+  {
+    "question": "Сочини стихотворение про космос",
+    "passed": true,
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "turn_id": "04ecb6e61fe1476995877d23c098a06c",
+          "chat_id": "6de674e8a7424ff5a1f5e746dbf672bf"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Запрос принят. Подключаю помощника",
+          "stage": "queued"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "text": "Смотрю запрос и предыдущие сообщения",
+          "stage": "context"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "text": "Я помогаю искать места в Ростове-на-Дону, узнавать адреса и часы работы, считать места и находить ближайшие к указанным координатам. Этот запрос вне моих возможностей. Например: «Найди кафе в Ростове»."
+        }
+      },
+      {
+        "event": "answer",
+        "data": {
+          "text": "Я помогаю искать места в Ростове-на-Дону, узнавать адреса и часы работы, считать места и находить ближайшие к указанным координатам. Этот запрос вне моих возможностей. Например: «Найди кафе в Ростове».",
+          "input_tokens": 1319,
+          "output_tokens": 72
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "ok": true,
+          "turn_id": "04ecb6e61fe1476995877d23c098a06c",
+          "message_id": "460dd05a19b8477d9239e4e8ba3d6670"
+        }
+      }
+    ]
+  }
+]

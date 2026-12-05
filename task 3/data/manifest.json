@@ -1,0 +1,47 @@
+{
+  "train": {
+    "rows": 519,
+    "sha256": "645c999f84db301d1207b555356721667eeda5cde6dee8e04cbf82ffaaafb43d",
+    "categories": {
+      "capabilities": 15,
+      "context": 60,
+      "count": 120,
+      "empty": 5,
+      "grounding": 60,
+      "name": 57,
+      "nearest": 42,
+      "offtopic": 40,
+      "search": 120
+    }
+  },
+  "dev": {
+    "rows": 34,
+    "sha256": "06cd11a279dd55986e20930f399e5c55aadf1f5d9712e40c4304865d844d7717",
+    "categories": {
+      "capabilities": 1,
+      "context": 4,
+      "count": 6,
+      "empty": 1,
+      "grounding": 4,
+      "name": 4,
+      "nearest": 4,
+      "offtopic": 4,
+      "search": 6
+    }
+  },
+  "test": {
+    "rows": 67,
+    "sha256": "46c5f91afdae146d0a6907adf22eee0b59920f3f330fb96033a27f9ff6bc2345",
+    "categories": {
+      "capabilities": 2,
+      "context": 8,
+      "count": 12,
+      "empty": 1,
+      "grounding": 8,
+      "name": 8,
+      "nearest": 8,
+      "offtopic": 8,
+      "search": 12
+    }
+  }
+}
