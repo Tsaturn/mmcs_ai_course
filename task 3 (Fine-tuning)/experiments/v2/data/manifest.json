@@ -1,0 +1,51 @@
+{
+  "protocol": "v2-template-holdout; v1 test not added to training",
+  "selection": "80 steps, lr=1e-4, init aligned; frozen before generation",
+  "splits": {
+    "train": {
+      "rows": 704,
+      "sha256": "b7e1f785e95815ddc921d2be15984ec76a8090e9fb9767a05fe0cd535092d44c",
+      "categories": {
+        "offtopic": 44,
+        "count": 144,
+        "nearest": 66,
+        "search": 132,
+        "grounding": 84,
+        "name": 80,
+        "context": 132,
+        "empty": 6,
+        "capabilities": 16
+      }
+    },
+    "dev": {
+      "rows": 34,
+      "sha256": "e840211547533a4a366b5a6898e5dcea872d22555571161b13da089fb460b203",
+      "categories": {
+        "name": 3,
+        "context": 9,
+        "count": 6,
+        "offtopic": 2,
+        "search": 6,
+        "grounding": 3,
+        "nearest": 3,
+        "empty": 1,
+        "capabilities": 1
+      }
+    },
+    "test": {
+      "rows": 63,
+      "sha256": "c1259b6db19d6bac8038d5f4242352d956c530ed17ce9656f10ad09655c2fef8",
+      "categories": {
+        "context": 18,
+        "nearest": 6,
+        "count": 12,
+        "search": 6,
+        "name": 6,
+        "offtopic": 6,
+        "capabilities": 2,
+        "grounding": 6,
+        "empty": 1
+      }
+    }
+  }
+}

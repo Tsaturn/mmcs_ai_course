@@ -9,6 +9,13 @@ adapters/aligned/*
 !adapters/aligned/README.md
 !adapters/aligned/SHA256SUMS
 !adapters/aligned/LICENSE
+!adapters/aligned-v2/
+adapters/aligned-v2/*
+!adapters/aligned-v2/adapter_model.safetensors
+!adapters/aligned-v2/adapter_config.json
+!adapters/aligned-v2/README.md
+!adapters/aligned-v2/SHA256SUMS
+!adapters/aligned-v2/LICENSE
 __pycache__/
 .pytest_cache/
 .env

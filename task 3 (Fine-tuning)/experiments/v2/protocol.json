@@ -1,0 +1,73 @@
+{
+  "source_commit_before_v2": "d27e15ec4a766c008fbff0cf43d0722cca38fef8",
+  "frozen_before_v2_test_generation": true,
+  "training": {
+    "initial_adapter": "adapters/aligned",
+    "output_adapter": "adapters/aligned-v2",
+    "steps": 80,
+    "learning_rate": 0.0001,
+    "accumulation": 8,
+    "seed": 42,
+    "optimizer_state": "new AdamW"
+  },
+  "selection": "No new test results used for training or hyperparameter selection",
+  "files_sha256": {
+    "lab3/train.py": "88e6974d73a6a2cde418e8cc6b63e555baece4a0dce58fd3412eef1c4e641f9d",
+    "lab3/runtime.py": "e1b865a3511e4642269280cdeaa0bcfb3c487187c11a8c97efdcaff314dc079b",
+    "lab3/evaluate.py": "ec0af2ecbae9cc9ddbda43728614ed75d9b4c5ae13e5f124c4b9cda723994217",
+    "lab3/evaluate_v2.py": "2d1b9a4b27ce5e4690f45fdc868dc03e22f0c587f05a51b54678df241f8d4146",
+    "lab3/dataset_v2.py": "d9c6cae3ab36124d3e7d2c0f11f43494dc2bfa2671441d4c73e44f9d326bb552",
+    "adapters/aligned/adapter_model.safetensors": "953d447a7148fa2b5f35ecbe5146c79f19b48f8c34de77ba07f3210e4f912bc0"
+  },
+  "data_manifest": {
+    "protocol": "v2-template-holdout; v1 test not added to training",
+    "selection": "80 steps, lr=1e-4, init aligned; frozen before generation",
+    "splits": {
+      "train": {
+        "rows": 704,
+        "sha256": "b7e1f785e95815ddc921d2be15984ec76a8090e9fb9767a05fe0cd535092d44c",
+        "categories": {
+          "offtopic": 44,
+          "count": 144,
+          "nearest": 66,
+          "search": 132,
+          "grounding": 84,
+          "name": 80,
+          "context": 132,
+          "empty": 6,
+          "capabilities": 16
+        }
+      },
+      "dev": {
+        "rows": 34,
+        "sha256": "e840211547533a4a366b5a6898e5dcea872d22555571161b13da089fb460b203",
+        "categories": {
+          "name": 3,
+          "context": 9,
+          "count": 6,
+          "offtopic": 2,
+          "search": 6,
+          "grounding": 3,
+          "nearest": 3,
+          "empty": 1,
+          "capabilities": 1
+        }
+      },
+      "test": {
+        "rows": 63,
+        "sha256": "c1259b6db19d6bac8038d5f4242352d956c530ed17ce9656f10ad09655c2fef8",
+        "categories": {
+          "context": 18,
+          "nearest": 6,
+          "count": 12,
+          "search": 6,
+          "name": 6,
+          "offtopic": 6,
+          "capabilities": 2,
+          "grounding": 6,
+          "empty": 1
+        }
+      }
+    }
+  }
+}
