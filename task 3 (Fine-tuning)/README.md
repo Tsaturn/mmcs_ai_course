@@ -35,7 +35,7 @@
 ## Состав проекта
 
 ```text
-task 3/
+task 3 (Fine-tuning)/
   adapters/aligned/       Готовые веса LoRA, конфигурация, карточка, SHA256
   data/                  train (519), dev (34), test (67), схемы инструментов
   lab3/                  Датасет, обучение, оценка, сервер модели
@@ -64,7 +64,7 @@ PowerShell, из папки, в которую хотите клонироват
 
 ```powershell
 git clone https://github.com/Tsaturn/mmcs_ai_course.git
-Set-Location 'mmcs_ai_course/task 3'
+Set-Location 'mmcs_ai_course/task 3 (Fine-tuning)'
 uv venv --python 3.13 .venv
 uv pip install --python .venv/Scripts/python.exe torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 uv pip install --python .venv/Scripts/python.exe -r requirements.txt
@@ -91,7 +91,7 @@ Invoke-RestMethod http://127.0.0.1:8004/health
 
 ## Проверка готовой модели
 
-Остановите сервер модели. Команды из `task 3`:
+Остановите сервер модели. Команды из `task 3 (Fine-tuning)`:
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -m pytest -q
@@ -108,7 +108,7 @@ Invoke-RestMethod http://127.0.0.1:8004/health
 
 ## Запуск сайта
 
-Из `task 3` установите отдельное окружение приложения:
+Из `task 3 (Fine-tuning)` установите отдельное окружение приложения:
 
 ```powershell
 Push-Location '../task 2'
@@ -124,13 +124,13 @@ Pop-Location
 OpenAI: нужны интернет и средства на API-балансе. Первое построение индекса также
 вызывает оплачиваемый API embeddings. Это гибридное приложение.
 
-Первый терминал из `task 3`:
+Первый терминал из `task 3 (Fine-tuning)`:
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -m lab3.server --adapter adapters/aligned
 ```
 
-Второй терминал, также из `task 3`:
+Второй терминал, также из `task 3 (Fine-tuning)`:
 
 ```powershell
 & '..\task 2\.venv\Scripts\python.exe' -X utf8 run_site.py
@@ -180,7 +180,7 @@ Thinking выключен. SSE сайта показывает публичны�
 
 ## Воспроизведение обучения
 
-Датасеты уже включены. С остановленным сервером модели, из `task 3`:
+Датасеты уже включены. С остановленным сервером модели, из `task 3 (Fine-tuning)`:
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -m lab3.train --steps 80 --name reproduced

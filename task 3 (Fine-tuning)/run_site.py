@@ -1,6 +1,6 @@
 """Reuse the committed MVP; override only its main LLM and runtime configuration.
 
-Run this using task 2's environment, alongside lab3.server in task 3's environment.
+Run this using task 2's environment, alongside lab3.server in task 3 (Fine-tuning)'s environment.
 Qdrant, embeddings and relevance checking remain the existing search subsystem.
 """
 import sys

@@ -32,7 +32,7 @@ lr=0,0002, seed=42. Обучаемых параметров: 2 293 760.
 
 ## Запуск
 
-Установите окружение по [README](../../README.md), затем из `task 3`:
+Установите окружение по [README](../../README.md), затем из `task 3 (Fine-tuning)`:
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -m lab3.server --adapter adapters/aligned
