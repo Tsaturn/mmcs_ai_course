@@ -1,0 +1,366 @@
+[
+  {
+    "query": "Какие аптеки есть в Ростове",
+    "seconds": 2.069,
+    "places": [
+      {
+        "id": "osm-node-12813276301",
+        "name": "Советская аптека",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      },
+      {
+        "id": "osm-way-441683764",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      },
+      {
+        "id": "osm-way-61379202",
+        "name": "Аптека Здоровье",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      },
+      {
+        "id": "osm-node-8506468994",
+        "name": "Еаптека",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      }
+    ],
+    "ranker_top": [
+      {
+        "id": "osm-node-12813276301",
+        "name": "Советская аптека",
+        "kind": "pharmacy",
+        "score": 3.2401
+      },
+      {
+        "id": "osm-way-441683764",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": 2.7999
+      },
+      {
+        "id": "osm-way-61379202",
+        "name": "Аптека Здоровье",
+        "kind": "pharmacy",
+        "score": 2.7285
+      },
+      {
+        "id": "osm-node-8506468994",
+        "name": "Еаптека",
+        "kind": "pharmacy",
+        "score": 2.7266
+      },
+      {
+        "id": "osm-node-1661832604",
+        "name": "Аптека №223",
+        "kind": "pharmacy",
+        "score": 2.7162
+      },
+      {
+        "id": "osm-node-9904255100",
+        "name": "Лаки Фарма",
+        "kind": "pharmacy",
+        "score": 2.6156
+      },
+      {
+        "id": "osm-way-1234110564",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": 2.5519
+      },
+      {
+        "id": "osm-node-2093503185",
+        "name": "Дешевая Аптека",
+        "kind": "pharmacy",
+        "score": 2.5318
+      },
+      {
+        "id": "osm-node-13641401001",
+        "name": "Социальная аптека",
+        "kind": "pharmacy",
+        "score": 2.2689
+      },
+      {
+        "id": "osm-way-747132747",
+        "name": "Аптека",
+        "kind": "pharmacy",
+        "score": 2.2354
+      },
+      {
+        "id": "osm-node-4316378584",
+        "name": "Радуга",
+        "kind": "pharmacy",
+        "score": 2.1478
+      },
+      {
+        "id": "osm-node-9904246761",
+        "name": "Лаки Фарма",
+        "kind": "pharmacy",
+        "score": 2.0636
+      }
+    ],
+    "ram_rss_mib": 4472.9
+  },
+  {
+    "query": "Где можно поесть хачапури",
+    "seconds": 9.829,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-node-3056527871",
+        "name": "St. Tropez",
+        "kind": "restaurant",
+        "score": -4.8442
+      },
+      {
+        "id": "osm-node-4066440451",
+        "name": "Якитория",
+        "kind": "restaurant",
+        "score": -4.9961
+      },
+      {
+        "id": "osm-node-10650564077",
+        "name": "Nahodu",
+        "kind": "cafe",
+        "score": -5.0483
+      },
+      {
+        "id": "osm-node-13387363703",
+        "name": "Лисичкино",
+        "kind": "restaurant",
+        "score": -5.1378
+      },
+      {
+        "id": "osm-way-213346067",
+        "name": "На даче",
+        "kind": "restaurant",
+        "score": -5.1634
+      },
+      {
+        "id": "osm-node-3446946093",
+        "name": "Силла",
+        "kind": "restaurant",
+        "score": -5.172
+      },
+      {
+        "id": "osm-node-13193568434",
+        "name": "Шамайка House",
+        "kind": "restaurant",
+        "score": -5.2488
+      },
+      {
+        "id": "osm-way-249321614",
+        "name": "Казачий курень",
+        "kind": "restaurant",
+        "score": -5.3412
+      },
+      {
+        "id": "osm-way-381548104",
+        "name": "Особенное",
+        "kind": "restaurant",
+        "score": -5.393
+      },
+      {
+        "id": "osm-node-559063754",
+        "name": "Бирхоф",
+        "kind": "restaurant",
+        "score": -5.4005
+      },
+      {
+        "id": "osm-node-3100055158",
+        "name": "Атаманская усадьба",
+        "kind": "restaurant",
+        "score": -5.4956
+      },
+      {
+        "id": "osm-node-4790157526",
+        "name": "ОшПош",
+        "kind": "restaurant",
+        "score": -5.5246
+      }
+    ],
+    "ram_rss_mib": 4495.8
+  },
+  {
+    "query": "Где находится ресторан Причал",
+    "seconds": 0.022,
+    "places": [
+      {
+        "id": "osm-way-105047615",
+        "name": "Причал",
+        "kind": "cafe",
+        "cuisine": "Кафе",
+        "relevance_basis": null
+      }
+    ],
+    "ranker_top": [],
+    "ram_rss_mib": 4496.0
+  },
+  {
+    "query": "Где купить корм для кошки",
+    "seconds": 7.973,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-node-11160110206",
+        "name": "Наполнитель Для Кошек",
+        "kind": "pet",
+        "score": -1.2106
+      },
+      {
+        "id": "osm-node-10650564074",
+        "name": "Petshop.ru",
+        "kind": "pet",
+        "score": -2.5697
+      },
+      {
+        "id": "osm-node-11964196718",
+        "name": "Зоомагазин",
+        "kind": "pet",
+        "score": -3.0184
+      },
+      {
+        "id": "osm-node-8359882209",
+        "name": "Феникс",
+        "kind": "pet",
+        "score": -3.4694
+      },
+      {
+        "id": "osm-node-4268041089",
+        "name": "Зоосити",
+        "kind": "veterinary",
+        "score": -3.4932
+      },
+      {
+        "id": "osm-node-5037222122",
+        "name": "Зоосити",
+        "kind": "pet",
+        "score": -3.7187
+      },
+      {
+        "id": "osm-node-10631002606",
+        "name": "Пятерочка",
+        "kind": "convenience",
+        "score": -4.3938
+      },
+      {
+        "id": "osm-way-248327933",
+        "name": "САД.КО",
+        "kind": "garden_centre",
+        "score": -4.3966
+      },
+      {
+        "id": "osm-node-6788413680",
+        "name": "Harmony and Style",
+        "kind": "curtain",
+        "score": -4.5987
+      },
+      {
+        "id": "osm-way-129513479",
+        "name": "Пятёрочка",
+        "kind": "supermarket",
+        "score": -4.8394
+      },
+      {
+        "id": "osm-node-4788745671",
+        "name": "Био-лекарь",
+        "kind": "pharmacy",
+        "score": -5.4027
+      },
+      {
+        "id": "osm-node-3784270300",
+        "name": "Ваш магазин",
+        "kind": "convenience",
+        "score": -5.4062
+      }
+    ],
+    "ram_rss_mib": 4504.0
+  },
+  {
+    "query": "Где можно взять велосипед напрокат",
+    "seconds": 8.19,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-node-691600075",
+        "name": "Самокат",
+        "kind": "bicycle",
+        "score": -2.0708
+      },
+      {
+        "id": "osm-node-5033212322",
+        "name": "Велопрестиж",
+        "kind": "bicycle",
+        "score": -3.2213
+      },
+      {
+        "id": "osm-node-5098355122",
+        "name": "Триал-Спорт",
+        "kind": "bicycle",
+        "score": -4.3295
+      },
+      {
+        "id": "osm-way-166961096",
+        "name": "Юрий Семёнович",
+        "kind": "bicycle",
+        "score": -5.2503
+      },
+      {
+        "id": "osm-way-94131550",
+        "name": "Ридер",
+        "kind": "fuel",
+        "score": -6.4297
+      },
+      {
+        "id": "osm-node-5086681356",
+        "name": "Строймаркет",
+        "kind": "hardware",
+        "score": -6.4884
+      },
+      {
+        "id": "osm-way-205206758",
+        "name": "Вавилония",
+        "kind": "mall",
+        "score": -7.1623
+      },
+      {
+        "id": "osm-node-13428707073",
+        "name": "Самокат",
+        "kind": "supermarket",
+        "score": -7.2139
+      },
+      {
+        "id": "osm-node-7430152266",
+        "name": "Колесо.ру",
+        "kind": "car_parts",
+        "score": -7.2449
+      },
+      {
+        "id": "osm-way-129513479",
+        "name": "Пятёрочка",
+        "kind": "supermarket",
+        "score": -7.7935
+      },
+      {
+        "id": "osm-way-82358124",
+        "name": "Прачечная",
+        "kind": "laundry",
+        "score": -7.8418
+      },
+      {
+        "id": "osm-way-129687429",
+        "name": "Лента",
+        "kind": "supermarket",
+        "score": -7.9189
+      }
+    ],
+    "ram_rss_mib": 4504.8
+  }
+]

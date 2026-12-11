@@ -94,6 +94,8 @@ def create_app(adapter=None,model_factory=None):
 
 
 if __name__=='__main__':
+    from .offline_guard import block_external_network
+    block_external_network()
     parser=argparse.ArgumentParser()
     parser.add_argument('--adapter')
     parser.add_argument('--port',type=int,default=8004)

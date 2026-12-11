@@ -1,0 +1,460 @@
+[
+  {
+    "query": "Какие аптеки есть в Ростове",
+    "seconds": 0.716,
+    "places": [
+      {
+        "id": "osm-node-8506468994",
+        "name": "Еаптека",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      },
+      {
+        "id": "osm-way-358492872",
+        "name": "Социальная аптека",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      },
+      {
+        "id": "osm-node-13641401001",
+        "name": "Социальная аптека",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      },
+      {
+        "id": "osm-node-9904246761",
+        "name": "Лаки Фарма",
+        "kind": "pharmacy",
+        "cuisine": "Аптека",
+        "relevance_basis": "Аптека"
+      }
+    ],
+    "ranker_top": [
+      {
+        "id": "osm-node-8506468994",
+        "name": "Еаптека",
+        "kind": "pharmacy",
+        "score": 3.5609
+      },
+      {
+        "id": "osm-way-358492872",
+        "name": "Социальная аптека",
+        "kind": "pharmacy",
+        "score": 3.5427
+      },
+      {
+        "id": "osm-node-13641401001",
+        "name": "Социальная аптека",
+        "kind": "pharmacy",
+        "score": 3.5427
+      },
+      {
+        "id": "osm-node-9904246761",
+        "name": "Лаки Фарма",
+        "kind": "pharmacy",
+        "score": 3.4429
+      },
+      {
+        "id": "osm-node-9904255100",
+        "name": "Лаки Фарма",
+        "kind": "pharmacy",
+        "score": 3.4429
+      },
+      {
+        "id": "osm-node-12813276301",
+        "name": "Советская аптека",
+        "kind": "pharmacy",
+        "score": 3.4334
+      },
+      {
+        "id": "osm-node-5157326763",
+        "name": "Аптека №16",
+        "kind": "pharmacy",
+        "score": 3.428
+      },
+      {
+        "id": "osm-node-1661832604",
+        "name": "Аптека №223",
+        "kind": "pharmacy",
+        "score": 3.3368
+      },
+      {
+        "id": "osm-way-441683764",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": 3.1968
+      },
+      {
+        "id": "osm-way-1206728975",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": 3.1968
+      },
+      {
+        "id": "osm-way-1234110564",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": 3.1968
+      },
+      {
+        "id": "osm-node-4788745671",
+        "name": "Био-лекарь",
+        "kind": "pharmacy",
+        "score": 3.0645
+      }
+    ],
+    "ram_rss_mib": 1402.4
+  },
+  {
+    "query": "Где можно поесть хачапури",
+    "seconds": 4.803,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-node-9034081783",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -6.3006
+      },
+      {
+        "id": "osm-node-9034030861",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -6.3006
+      },
+      {
+        "id": "osm-node-9034080698",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -6.3251
+      },
+      {
+        "id": "osm-node-9034006642",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -6.6217
+      },
+      {
+        "id": "osm-node-4066440451",
+        "name": "Якитория",
+        "kind": "restaurant",
+        "score": -6.7712
+      },
+      {
+        "id": "osm-way-261139118",
+        "name": "Осетинские пироги",
+        "kind": "restaurant",
+        "score": -6.7766
+      },
+      {
+        "id": "osm-node-8560645418",
+        "name": "Осака",
+        "kind": "cafe",
+        "score": -6.8171
+      },
+      {
+        "id": "osm-node-5120084021",
+        "name": "Suli da guli",
+        "kind": "restaurant",
+        "score": -6.8195
+      },
+      {
+        "id": "osm-node-4444122427",
+        "name": "Осака",
+        "kind": "restaurant",
+        "score": -6.8231
+      },
+      {
+        "id": "osm-node-6471948585",
+        "name": "Дым и Мясо",
+        "kind": "cafe",
+        "score": -6.8463
+      },
+      {
+        "id": "osm-node-7961090786",
+        "name": "Раки и Гады",
+        "kind": "pub",
+        "score": -6.8463
+      },
+      {
+        "id": "osm-way-258700837",
+        "name": "Васаби",
+        "kind": "restaurant",
+        "score": -6.8474
+      }
+    ],
+    "ram_rss_mib": 1412.6
+  },
+  {
+    "query": "Где находится ресторан Причал",
+    "seconds": 1.221,
+    "places": [
+      {
+        "id": "osm-way-105047615",
+        "name": "Причал",
+        "kind": "cafe",
+        "cuisine": "Кафе",
+        "relevance_basis": null
+      },
+      {
+        "id": "osm-node-1645281115",
+        "name": "Соблазн",
+        "kind": "restaurant",
+        "cuisine": "Ресторан",
+        "relevance_basis": "Ресторан"
+      },
+      {
+        "id": "osm-way-129400591",
+        "name": "ПАРК",
+        "kind": "cafe",
+        "cuisine": "Русская",
+        "relevance_basis": "Кафе; кухня: Русская"
+      },
+      {
+        "id": "osm-node-2150916841",
+        "name": "Шале",
+        "kind": "restaurant",
+        "cuisine": "Ресторан",
+        "relevance_basis": "Ресторан"
+      }
+    ],
+    "ranker_top": [
+      {
+        "id": "osm-node-1645281115",
+        "name": "Соблазн",
+        "kind": "restaurant",
+        "score": 1.6212
+      },
+      {
+        "id": "osm-way-129400591",
+        "name": "ПАРК",
+        "kind": "cafe",
+        "score": 0.9221
+      },
+      {
+        "id": "osm-node-2150916841",
+        "name": "Шале",
+        "kind": "restaurant",
+        "score": 0.7973
+      },
+      {
+        "id": "osm-node-3446946093",
+        "name": "Силла",
+        "kind": "restaurant",
+        "score": 0.7841
+      },
+      {
+        "id": "osm-node-5969632485",
+        "name": "Обедово",
+        "kind": "cafe",
+        "score": 0.597
+      },
+      {
+        "id": "osm-node-7981521896",
+        "name": "Фарфор",
+        "kind": "cafe",
+        "score": 0.4007
+      },
+      {
+        "id": "osm-node-270364686",
+        "name": "Пирс",
+        "kind": "restaurant",
+        "score": 0.1674
+      },
+      {
+        "id": "osm-way-261612051",
+        "name": "Маринад",
+        "kind": "bar",
+        "score": 0.1432
+      },
+      {
+        "id": "osm-node-939468513",
+        "name": "Волна",
+        "kind": "bar",
+        "score": 0.1099
+      },
+      {
+        "id": "osm-node-5329880051",
+        "name": "Чинар",
+        "kind": "restaurant",
+        "score": -0.277
+      },
+      {
+        "id": "osm-node-3016844620",
+        "name": "Friendly",
+        "kind": "bar",
+        "score": -0.3171
+      },
+      {
+        "id": "osm-way-205220502",
+        "name": "Жемчужина",
+        "kind": "cafe",
+        "score": -0.6878
+      }
+    ],
+    "ram_rss_mib": 1412.9
+  },
+  {
+    "query": "Где купить корм для кошки",
+    "seconds": 6.444,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-node-6471948585",
+        "name": "Дым и Мясо",
+        "kind": "cafe",
+        "score": -6.3231
+      },
+      {
+        "id": "osm-node-9034030861",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -6.4936
+      },
+      {
+        "id": "osm-node-9034080698",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -6.5857
+      },
+      {
+        "id": "osm-node-9034006642",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -6.67
+      },
+      {
+        "id": "osm-node-10744890533",
+        "name": "Черная кошка",
+        "kind": "cafe",
+        "score": -6.6775
+      },
+      {
+        "id": "osm-node-1599055389",
+        "name": "KFC",
+        "kind": "fast_food",
+        "score": -6.7468
+      },
+      {
+        "id": "osm-node-11160110206",
+        "name": "Наполнитель Для Кошек",
+        "kind": "pet",
+        "score": -6.753
+      },
+      {
+        "id": "osm-node-13387363601",
+        "name": "Вкусно и точка",
+        "kind": "fast_food",
+        "score": -6.8068
+      },
+      {
+        "id": "osm-node-7961090786",
+        "name": "Раки и Гады",
+        "kind": "pub",
+        "score": -6.8151
+      },
+      {
+        "id": "osm-node-616745826",
+        "name": "Шаурма Маркет",
+        "kind": "fast_food",
+        "score": -6.8154
+      },
+      {
+        "id": "osm-node-7787630585",
+        "name": "Кафе-мороженое Амаркорд",
+        "kind": "cafe",
+        "score": -6.8244
+      },
+      {
+        "id": "osm-node-4212303696",
+        "name": "Pitaтельно",
+        "kind": "fast_food",
+        "score": -6.8314
+      }
+    ],
+    "ram_rss_mib": 1415.5
+  },
+  {
+    "query": "Где можно взять велосипед напрокат",
+    "seconds": 8.263,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-way-310649178",
+        "name": "Порше Центр Ростов",
+        "kind": "car",
+        "score": -6.6585
+      },
+      {
+        "id": "osm-node-5033212322",
+        "name": "Велопрестиж",
+        "kind": "bicycle",
+        "score": -6.8426
+      },
+      {
+        "id": "osm-way-129513479",
+        "name": "Пятёрочка",
+        "kind": "supermarket",
+        "score": -6.8529
+      },
+      {
+        "id": "osm-node-5086681356",
+        "name": "Строймаркет",
+        "kind": "hardware",
+        "score": -6.8539
+      },
+      {
+        "id": "osm-node-6821422398",
+        "name": "Находка",
+        "kind": "car_parts",
+        "score": -6.854
+      },
+      {
+        "id": "osm-node-691600075",
+        "name": "Самокат",
+        "kind": "bicycle",
+        "score": -6.855
+      },
+      {
+        "id": "osm-node-13785124401",
+        "name": "Магнит",
+        "kind": "supermarket",
+        "score": -6.8557
+      },
+      {
+        "id": "osm-way-77352712",
+        "name": "Лента",
+        "kind": "supermarket",
+        "score": -6.8558
+      },
+      {
+        "id": "osm-way-83611151",
+        "name": "Лента",
+        "kind": "supermarket",
+        "score": -6.8558
+      },
+      {
+        "id": "osm-way-129687429",
+        "name": "Лента",
+        "kind": "supermarket",
+        "score": -6.8558
+      },
+      {
+        "id": "osm-node-1205509724",
+        "name": "Бегeмотик",
+        "kind": "toys",
+        "score": -6.8595
+      },
+      {
+        "id": "osm-way-631625233",
+        "name": "Находка",
+        "kind": "car_parts",
+        "score": -6.8596
+      }
+    ],
+    "ram_rss_mib": 1421.7
+  }
+]

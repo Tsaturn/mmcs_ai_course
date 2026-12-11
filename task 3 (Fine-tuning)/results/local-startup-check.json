@@ -1,0 +1,24 @@
+{
+  "model": {
+    "status": "ok",
+    "adapter": "aligned-v2",
+    "concurrency": 1
+  },
+  "site": {
+    "status": "ok",
+    "catalog_count": 1434,
+    "search_ready": true,
+    "configured": true,
+    "catalog_type": "OpenStreetMap / ODbL"
+  },
+  "local": {
+    "mode": "local",
+    "openai_key_required": false,
+    "search_device": "cpu",
+    "search_ready": true,
+    "indexed_places": 1434,
+    "blocked_external_attempts": 0,
+    "model_load_metrics": {},
+    "ranker_metrics": {}
+  }
+}

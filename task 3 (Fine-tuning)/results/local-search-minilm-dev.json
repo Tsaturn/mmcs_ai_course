@@ -1,0 +1,410 @@
+[
+  {
+    "query": "Какие аптеки есть в Ростове",
+    "seconds": 0.262,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-way-61379202",
+        "name": "Аптека Здоровье",
+        "kind": "pharmacy",
+        "score": -2.9331
+      },
+      {
+        "id": "osm-node-5157326763",
+        "name": "Аптека №16",
+        "kind": "pharmacy",
+        "score": -3.167
+      },
+      {
+        "id": "osm-node-1661832604",
+        "name": "Аптека №223",
+        "kind": "pharmacy",
+        "score": -3.1976
+      },
+      {
+        "id": "osm-node-12813276301",
+        "name": "Советская аптека",
+        "kind": "pharmacy",
+        "score": -3.3025
+      },
+      {
+        "id": "osm-node-4316378584",
+        "name": "Радуга",
+        "kind": "pharmacy",
+        "score": -3.4625
+      },
+      {
+        "id": "osm-node-9904246761",
+        "name": "Лаки Фарма",
+        "kind": "pharmacy",
+        "score": -3.4672
+      },
+      {
+        "id": "osm-node-9904255100",
+        "name": "Лаки Фарма",
+        "kind": "pharmacy",
+        "score": -3.4672
+      },
+      {
+        "id": "osm-node-8506468994",
+        "name": "Еаптека",
+        "kind": "pharmacy",
+        "score": -3.6287
+      },
+      {
+        "id": "osm-way-255822054",
+        "name": "Ригла",
+        "kind": "pharmacy",
+        "score": -3.6375
+      },
+      {
+        "id": "osm-way-441683764",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": -3.8022
+      },
+      {
+        "id": "osm-way-1206728975",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": -3.8022
+      },
+      {
+        "id": "osm-way-1234110564",
+        "name": "Целитель",
+        "kind": "pharmacy",
+        "score": -3.8022
+      }
+    ],
+    "ram_rss_mib": 1348.3
+  },
+  {
+    "query": "Где можно поесть хачапури",
+    "seconds": 1.781,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-node-1629417794",
+        "name": "New York",
+        "kind": "restaurant",
+        "score": -2.5934
+      },
+      {
+        "id": "osm-way-227532627",
+        "name": "Амстердам",
+        "kind": "restaurant",
+        "score": -2.9276
+      },
+      {
+        "id": "osm-way-274096681",
+        "name": "Burger & Smoke",
+        "kind": "restaurant",
+        "score": -3.0674
+      },
+      {
+        "id": "osm-node-5134723921",
+        "name": "Пивной магазин \"Хмель\"",
+        "kind": "bar",
+        "score": -3.6327
+      },
+      {
+        "id": "osm-node-9034006642",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -3.6443
+      },
+      {
+        "id": "osm-node-8746471191",
+        "name": "Сицилия",
+        "kind": "cafe",
+        "score": -3.6605
+      },
+      {
+        "id": "osm-node-9034030861",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -3.7353
+      },
+      {
+        "id": "osm-node-9034081783",
+        "name": "Kikchak",
+        "kind": "fast_food",
+        "score": -3.7353
+      },
+      {
+        "id": "osm-node-5120084021",
+        "name": "Suli da guli",
+        "kind": "restaurant",
+        "score": -3.736
+      },
+      {
+        "id": "osm-node-4066440451",
+        "name": "Якитория",
+        "kind": "restaurant",
+        "score": -3.77
+      },
+      {
+        "id": "osm-way-381548101",
+        "name": "Банкет-холл Жемчужный",
+        "kind": "restaurant",
+        "score": -3.7953
+      },
+      {
+        "id": "osm-node-559063754",
+        "name": "Бирхоф",
+        "kind": "restaurant",
+        "score": -3.8143
+      }
+    ],
+    "ram_rss_mib": 1352.7
+  },
+  {
+    "query": "Где находится ресторан Причал",
+    "seconds": 0.408,
+    "places": [
+      {
+        "id": "osm-way-105047615",
+        "name": "Причал",
+        "kind": "cafe",
+        "cuisine": "Кафе",
+        "relevance_basis": null
+      }
+    ],
+    "ranker_top": [
+      {
+        "id": "osm-way-274096681",
+        "name": "Burger & Smoke",
+        "kind": "restaurant",
+        "score": -1.9582
+      },
+      {
+        "id": "osm-way-98220104",
+        "name": "Вкусно — и точка",
+        "kind": "fast_food",
+        "score": -2.6381
+      },
+      {
+        "id": "osm-node-5134723921",
+        "name": "Пивной магазин \"Хмель\"",
+        "kind": "bar",
+        "score": -2.6534
+      },
+      {
+        "id": "osm-node-10631002505",
+        "name": "Вкусный шашлык",
+        "kind": "cafe",
+        "score": -2.7863
+      },
+      {
+        "id": "osm-node-5301921762",
+        "name": "Ближняя дача",
+        "kind": "restaurant",
+        "score": -2.7878
+      },
+      {
+        "id": "osm-node-3016844620",
+        "name": "Friendly",
+        "kind": "bar",
+        "score": -2.9791
+      },
+      {
+        "id": "osm-node-3478776292",
+        "name": "Arts House",
+        "kind": "restaurant",
+        "score": -3.0326
+      },
+      {
+        "id": "osm-node-6606111185",
+        "name": "Old Time Pub",
+        "kind": "pub",
+        "score": -3.1002
+      },
+      {
+        "id": "osm-node-3056527871",
+        "name": "St. Tropez",
+        "kind": "restaurant",
+        "score": -3.1191
+      },
+      {
+        "id": "osm-node-4440481392",
+        "name": "Шаурма маркет",
+        "kind": "cafe",
+        "score": -3.1545
+      },
+      {
+        "id": "osm-way-264643757",
+        "name": "Аэропорт",
+        "kind": "restaurant",
+        "score": -3.1916
+      },
+      {
+        "id": "osm-way-339300682",
+        "name": "ПИЦЦА",
+        "kind": "fast_food",
+        "score": -3.2187
+      }
+    ],
+    "ram_rss_mib": 1353.3
+  },
+  {
+    "query": "Где купить корм для кошки",
+    "seconds": 1.775,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-node-10650564074",
+        "name": "Petshop.ru",
+        "kind": "pet",
+        "score": -0.789
+      },
+      {
+        "id": "osm-node-5134723921",
+        "name": "Пивной магазин \"Хмель\"",
+        "kind": "bar",
+        "score": -2.4124
+      },
+      {
+        "id": "osm-node-268001409",
+        "name": "Ростов-на-Дону 344072",
+        "kind": "post_office",
+        "score": -2.4932
+      },
+      {
+        "id": "osm-node-11160110206",
+        "name": "Наполнитель Для Кошек",
+        "kind": "pet",
+        "score": -2.5037
+      },
+      {
+        "id": "osm-node-4268041089",
+        "name": "Зоосити",
+        "kind": "veterinary",
+        "score": -2.552
+      },
+      {
+        "id": "osm-node-4066440451",
+        "name": "Якитория",
+        "kind": "restaurant",
+        "score": -2.6766
+      },
+      {
+        "id": "osm-way-299117891",
+        "name": "Мясной дом",
+        "kind": "butcher",
+        "score": -2.7426
+      },
+      {
+        "id": "osm-node-4088548299",
+        "name": "Эротик Сити",
+        "kind": "erotic",
+        "score": -2.7476
+      },
+      {
+        "id": "osm-node-599240421",
+        "name": "Сбербанк",
+        "kind": "bank",
+        "score": -2.7536
+      },
+      {
+        "id": "osm-node-2125163928",
+        "name": "Свободное пространство Циферблат",
+        "kind": "cafe",
+        "score": -2.8588
+      },
+      {
+        "id": "osm-node-5037222122",
+        "name": "Зоосити",
+        "kind": "pet",
+        "score": -2.9553
+      },
+      {
+        "id": "osm-node-13917902901",
+        "name": "Табак",
+        "kind": "tobacco",
+        "score": -3.0423
+      }
+    ],
+    "ram_rss_mib": 1354.6
+  },
+  {
+    "query": "Где можно взять велосипед напрокат",
+    "seconds": 1.92,
+    "places": [],
+    "ranker_top": [
+      {
+        "id": "osm-way-310649178",
+        "name": "Порше Центр Ростов",
+        "kind": "car",
+        "score": -4.3408
+      },
+      {
+        "id": "osm-node-13770797102",
+        "name": "Валдберис",
+        "kind": "outpost",
+        "score": -4.5986
+      },
+      {
+        "id": "osm-node-5134723921",
+        "name": "Пивной магазин \"Хмель\"",
+        "kind": "bar",
+        "score": -4.6266
+      },
+      {
+        "id": "osm-node-8746471191",
+        "name": "Сицилия",
+        "kind": "cafe",
+        "score": -4.9873
+      },
+      {
+        "id": "osm-node-268001409",
+        "name": "Ростов-на-Дону 344072",
+        "kind": "post_office",
+        "score": -5.0067
+      },
+      {
+        "id": "osm-way-253530077",
+        "name": "Яндекс.Маркет",
+        "kind": "outpost",
+        "score": -5.0577
+      },
+      {
+        "id": "osm-node-12813276401",
+        "name": "Яндекс.Маркет",
+        "kind": "outpost",
+        "score": -5.0577
+      },
+      {
+        "id": "osm-way-67722141",
+        "name": "Прогресс",
+        "kind": "fuel",
+        "score": -5.2369
+      },
+      {
+        "id": "osm-node-1831488599",
+        "name": "Прогресс",
+        "kind": "fuel",
+        "score": -5.2369
+      },
+      {
+        "id": "osm-node-5109855723",
+        "name": "Туалет на Газетном",
+        "kind": "attraction",
+        "score": -5.2642
+      },
+      {
+        "id": "osm-node-4066440451",
+        "name": "Якитория",
+        "kind": "restaurant",
+        "score": -5.2874
+      },
+      {
+        "id": "osm-way-205206758",
+        "name": "Вавилония",
+        "kind": "mall",
+        "score": -5.3006
+      }
+    ],
+    "ram_rss_mib": 1354.9
+  }
+]

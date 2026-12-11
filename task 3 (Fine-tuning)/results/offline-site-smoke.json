@@ -1,0 +1,1097 @@
+{
+  "cases": [
+    {
+      "question": "Что ты умеешь?",
+      "passed": true,
+      "seconds": 3.732,
+      "answer": "Я могу:\n• Искать места в Ростове-на-Дону по смыслу запроса, названию, типу и доступным сведениям.\n• Уточнять адрес, часы работы и другие сведения, если они есть в каталоге.\n• Считать места в доступном каталоге, в том числе по типу или кухне.\n• Находить ближайшие места к указанным вами координатам и показывать расстояние по прямой.\n• Учитывать предыдущие сообщения в текущем диалоге и уточнять результаты поиска.\n\nОграничения:\n• Доступны места Ростова-на-Дону с названием и адресом.\n• Меню, цены и рейтинги неизвестны. Нельзя подтвердить наличие блюда, строгую диету или соответствие бюджету.\n• Не выполняю бронирования, заказы, построение маршрутов или поиск актуальных данных в интернете.\n• Не отвечаю на вопросы, не связанные с поиском мест или моими возможностями.\n\nНапример: Найди кофейню",
+      "tools": [
+        "describe_capabilities"
+      ],
+      "places": [],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "5eadb39d70574e61ade4dbff2f452263",
+            "chat_id": "b32a45862bc84dc8aa49756ed66dad51"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Показываю, чем могу помочь",
+            "stage": "tool",
+            "tool": "describe_capabilities"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Результат получен. Сопоставляю с вашим запросом",
+            "stage": "result"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "Я могу:\n• Искать места в Ростове-на-Дону по смыслу запроса, названию, типу и доступным сведениям.\n• Уточнять адрес, часы работы и другие сведения, если они есть в каталоге.\n• Считать места в доступном каталоге, в том числе по типу или кухне.\n• Находить ближайшие места к указанным вами координатам и показывать расстояние по прямой.\n• Учитывать предыдущие сообщения в текущем диалоге и уточнять результаты поиска.\n\nОграничения:\n• Доступны места Ростова-на-Дону с названием и адресом.\n• Меню, цены и рейтинги неизвестны. Нельзя подтвердить наличие блюда, строгую диету или соответствие бюджету.\n• Не выполняю бронирования, заказы, построение маршрутов или поиск актуальных данных в интернете.\n• Не отвечаю на вопросы, не связанные с поиском мест или моими возможностями.\n\nНапример: Найди кофейню",
+            "input_tokens": 1311,
+            "output_tokens": 16
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "5eadb39d70574e61ade4dbff2f452263",
+            "message_id": "3e3c20d689bc49ccac32a61f0779699f"
+          }
+        }
+      ]
+    },
+    {
+      "question": "Сколько почтовых отделений в Ростове?",
+      "passed": true,
+      "seconds": 3.347,
+      "answer": "В доступном каталоге — 39. Это количество доступных записей по запросу.",
+      "tools": [
+        "count_places"
+      ],
+      "places": [],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "e6851049ad484195ab2a7ac6324748de",
+            "chat_id": "75f023b572ef445886c78363878f2018"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Считаю места в каталоге",
+            "stage": "tool",
+            "tool": "count_places"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Результат получен. Сопоставляю с вашим запросом",
+            "stage": "result"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "В доступном каталоге — 39. Это количество доступных записей по запросу.",
+            "input_tokens": 1319,
+            "output_tokens": 21
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "e6851049ad484195ab2a7ac6324748de",
+            "message_id": "ccf7785cb4e94b83bbc6f6b9180bd9a0"
+          }
+        }
+      ]
+    },
+    {
+      "question": "Найди аптеки в Ростове",
+      "passed": true,
+      "seconds": 38.984,
+      "answer": "Аптека — Социалистическая улица 60А.\nЕаптека — улица Тружеников 39/3 К1.\nАптека №223 — проспект Шолохова 209.\nСоветская аптека — Братский переулок 58.",
+      "tools": [
+        "semantic_search"
+      ],
+      "places": [
+        {
+          "id": "osm-way-747132747",
+          "osm_type": "way",
+          "category": "amenity",
+          "kind": "pharmacy",
+          "name": "Аптека",
+          "brand": null,
+          "street": "Социалистическая улица 60А",
+          "housenumber": "60А",
+          "hours": "Пн-Вс 08:00-22:00",
+          "is_24_7": 0,
+          "cuisine": "Аптека",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": null,
+          "website": null,
+          "lat": 47.284098,
+          "lon": 39.5200474,
+          "source_url": "https://www.openstreetmap.org/way/747132747",
+          "kind_label": "Аптека",
+          "cuisine_raw": null,
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage",
+          "score": 0.8709,
+          "relevance_basis": "Аптека"
+        },
+        {
+          "id": "osm-node-8506468994",
+          "osm_type": "node",
+          "category": "amenity",
+          "kind": "pharmacy",
+          "name": "Еаптека",
+          "brand": null,
+          "street": "улица Тружеников 39/3 К1",
+          "housenumber": "39/3 К1",
+          "hours": "Пн-Вс 09:00-21:00",
+          "is_24_7": 0,
+          "cuisine": "Аптека",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": "+7 800 7007711",
+          "website": "https://www.eapteka.ru/",
+          "lat": 47.2002675,
+          "lon": 39.6524339,
+          "source_url": "https://www.openstreetmap.org/node/8506468994",
+          "kind_label": "Аптека",
+          "cuisine_raw": null,
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage",
+          "score": 0.8663,
+          "relevance_basis": "Аптека"
+        },
+        {
+          "id": "osm-node-1661832604",
+          "osm_type": "node",
+          "category": "amenity",
+          "kind": "pharmacy",
+          "name": "Аптека №223",
+          "brand": null,
+          "street": "проспект Шолохова 209",
+          "housenumber": "209",
+          "hours": null,
+          "is_24_7": null,
+          "cuisine": "Аптека",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": null,
+          "website": null,
+          "lat": 47.2612333,
+          "lon": 39.806742,
+          "source_url": "https://www.openstreetmap.org/node/1661832604",
+          "kind_label": "Аптека",
+          "cuisine_raw": null,
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage",
+          "score": 0.8664,
+          "relevance_basis": "Аптека"
+        },
+        {
+          "id": "osm-node-12813276301",
+          "osm_type": "node",
+          "category": "amenity",
+          "kind": "pharmacy",
+          "name": "Советская аптека",
+          "brand": "Советская аптека",
+          "street": "Братский переулок 58",
+          "housenumber": "58",
+          "hours": null,
+          "is_24_7": null,
+          "cuisine": "Аптека",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": null,
+          "website": null,
+          "lat": 47.2215275,
+          "lon": 39.6989911,
+          "source_url": "https://www.openstreetmap.org/node/12813276301",
+          "kind_label": "Аптека",
+          "cuisine_raw": null,
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage",
+          "score": 0.8554,
+          "relevance_basis": "Аптека"
+        }
+      ],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "f37b3301c8d340b4ade35494afc496b7",
+            "chat_id": "04448247dffc471e9664058a7c9064f7"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Ищу места и проверяю соответствие вашему запросу",
+            "stage": "tool",
+            "tool": "semantic_search"
+          }
+        },
+        {
+          "event": "places",
+          "data": {
+            "places": [
+              {
+                "id": "osm-way-747132747",
+                "osm_type": "way",
+                "category": "amenity",
+                "kind": "pharmacy",
+                "name": "Аптека",
+                "brand": null,
+                "street": "Социалистическая улица 60А",
+                "housenumber": "60А",
+                "hours": "Пн-Вс 08:00-22:00",
+                "is_24_7": 0,
+                "cuisine": "Аптека",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": null,
+                "website": null,
+                "lat": 47.284098,
+                "lon": 39.5200474,
+                "source_url": "https://www.openstreetmap.org/way/747132747",
+                "kind_label": "Аптека",
+                "cuisine_raw": null,
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage",
+                "score": 0.8709,
+                "relevance_basis": "Аптека"
+              },
+              {
+                "id": "osm-node-8506468994",
+                "osm_type": "node",
+                "category": "amenity",
+                "kind": "pharmacy",
+                "name": "Еаптека",
+                "brand": null,
+                "street": "улица Тружеников 39/3 К1",
+                "housenumber": "39/3 К1",
+                "hours": "Пн-Вс 09:00-21:00",
+                "is_24_7": 0,
+                "cuisine": "Аптека",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": "+7 800 7007711",
+                "website": "https://www.eapteka.ru/",
+                "lat": 47.2002675,
+                "lon": 39.6524339,
+                "source_url": "https://www.openstreetmap.org/node/8506468994",
+                "kind_label": "Аптека",
+                "cuisine_raw": null,
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage",
+                "score": 0.8663,
+                "relevance_basis": "Аптека"
+              },
+              {
+                "id": "osm-node-1661832604",
+                "osm_type": "node",
+                "category": "amenity",
+                "kind": "pharmacy",
+                "name": "Аптека №223",
+                "brand": null,
+                "street": "проспект Шолохова 209",
+                "housenumber": "209",
+                "hours": null,
+                "is_24_7": null,
+                "cuisine": "Аптека",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": null,
+                "website": null,
+                "lat": 47.2612333,
+                "lon": 39.806742,
+                "source_url": "https://www.openstreetmap.org/node/1661832604",
+                "kind_label": "Аптека",
+                "cuisine_raw": null,
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage",
+                "score": 0.8664,
+                "relevance_basis": "Аптека"
+              },
+              {
+                "id": "osm-node-12813276301",
+                "osm_type": "node",
+                "category": "amenity",
+                "kind": "pharmacy",
+                "name": "Советская аптека",
+                "brand": "Советская аптека",
+                "street": "Братский переулок 58",
+                "housenumber": "58",
+                "hours": null,
+                "is_24_7": null,
+                "cuisine": "Аптека",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": null,
+                "website": null,
+                "lat": 47.2215275,
+                "lon": 39.6989911,
+                "source_url": "https://www.openstreetmap.org/node/12813276301",
+                "kind_label": "Аптека",
+                "cuisine_raw": null,
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage",
+                "score": 0.8554,
+                "relevance_basis": "Аптека"
+              }
+            ],
+            "replace": true
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Результат получен. Сопоставляю с вашим запросом",
+            "stage": "result"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "Аптека — Социалистическая улица 60А.\nЕаптека — улица Тружеников 39/3 К1.\nАптека №223 — проспект Шолохова 209.\nСоветская аптека — Братский переулок 58.",
+            "input_tokens": 1317,
+            "output_tokens": 38
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "f37b3301c8d340b4ade35494afc496b7",
+            "message_id": "3343f4a6fedb4303b9c925b11c99ab38"
+          }
+        }
+      ]
+    },
+    {
+      "question": "Какой адрес у первого?",
+      "passed": true,
+      "seconds": 5.746,
+      "answer": "Аптека — Социалистическая улица 60А. Пн-Вс 08:00-22:00.",
+      "tools": [
+        "get_place_details"
+      ],
+      "places": [
+        {
+          "id": "osm-way-747132747",
+          "osm_type": "way",
+          "category": "amenity",
+          "kind": "pharmacy",
+          "name": "Аптека",
+          "brand": null,
+          "street": "Социалистическая улица 60А",
+          "housenumber": "60А",
+          "hours": "Пн-Вс 08:00-22:00",
+          "is_24_7": 0,
+          "cuisine": "Аптека",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": null,
+          "website": null,
+          "lat": 47.284098,
+          "lon": 39.5200474,
+          "source_url": "https://www.openstreetmap.org/way/747132747",
+          "kind_label": "Аптека",
+          "cuisine_raw": null,
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage"
+        }
+      ],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "da61a15ef8e74267a8898d4d852a96ee",
+            "chat_id": "04448247dffc471e9664058a7c9064f7"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Уточняю сведения о месте",
+            "stage": "tool",
+            "tool": "get_place_details"
+          }
+        },
+        {
+          "event": "places",
+          "data": {
+            "places": [
+              {
+                "id": "osm-way-747132747",
+                "osm_type": "way",
+                "category": "amenity",
+                "kind": "pharmacy",
+                "name": "Аптека",
+                "brand": null,
+                "street": "Социалистическая улица 60А",
+                "housenumber": "60А",
+                "hours": "Пн-Вс 08:00-22:00",
+                "is_24_7": 0,
+                "cuisine": "Аптека",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": null,
+                "website": null,
+                "lat": 47.284098,
+                "lon": 39.5200474,
+                "source_url": "https://www.openstreetmap.org/way/747132747",
+                "kind_label": "Аптека",
+                "cuisine_raw": null,
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage"
+              }
+            ],
+            "replace": true
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Результат получен. Сопоставляю с вашим запросом",
+            "stage": "result"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "Аптека — Социалистическая улица 60А. Пн-Вс 08:00-22:00.",
+            "input_tokens": 2316,
+            "output_tokens": 34
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "da61a15ef8e74267a8898d4d852a96ee",
+            "message_id": "11a3148eb3fd4345a49e4f79f0eef4bd"
+          }
+        }
+      ]
+    },
+    {
+      "question": "Где купить корм для кошки?",
+      "passed": true,
+      "seconds": 5.58,
+      "answer": "Наполнитель Для Кошек — улица Вересаева 101/6 с1.",
+      "tools": [
+        "semantic_search"
+      ],
+      "places": [
+        {
+          "id": "osm-node-11160110206",
+          "osm_type": "node",
+          "category": "shop",
+          "kind": "pet",
+          "name": "Наполнитель Для Кошек",
+          "brand": null,
+          "street": "улица Вересаева 101/6 с1",
+          "housenumber": "101/6 с1",
+          "hours": "Пн-Вс 10:00-23:00",
+          "is_24_7": 0,
+          "cuisine": "Зоомагазин",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": "+79885607667",
+          "website": "https://vk.com/sillysilic",
+          "lat": 47.2399924,
+          "lon": 39.8025805,
+          "source_url": "https://www.openstreetmap.org/node/11160110206",
+          "kind_label": "Зоомагазин",
+          "cuisine_raw": null,
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage",
+          "score": 0.8635,
+          "relevance_basis": "Зоомагазин"
+        }
+      ],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "540097493bc445989862a04826fe21f8",
+            "chat_id": "f3acd98a260b420985e6fd07dd504c0c"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Ищу места и проверяю соответствие вашему запросу",
+            "stage": "tool",
+            "tool": "semantic_search"
+          }
+        },
+        {
+          "event": "places",
+          "data": {
+            "places": [
+              {
+                "id": "osm-node-11160110206",
+                "osm_type": "node",
+                "category": "shop",
+                "kind": "pet",
+                "name": "Наполнитель Для Кошек",
+                "brand": null,
+                "street": "улица Вересаева 101/6 с1",
+                "housenumber": "101/6 с1",
+                "hours": "Пн-Вс 10:00-23:00",
+                "is_24_7": 0,
+                "cuisine": "Зоомагазин",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": "+79885607667",
+                "website": "https://vk.com/sillysilic",
+                "lat": 47.2399924,
+                "lon": 39.8025805,
+                "source_url": "https://www.openstreetmap.org/node/11160110206",
+                "kind_label": "Зоомагазин",
+                "cuisine_raw": null,
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage",
+                "score": 0.8635,
+                "relevance_basis": "Зоомагазин"
+              }
+            ],
+            "replace": true
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Результат получен. Сопоставляю с вашим запросом",
+            "stage": "result"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "Наполнитель Для Кошек — улица Вересаева 101/6 с1.",
+            "input_tokens": 1314,
+            "output_tokens": 34
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "540097493bc445989862a04826fe21f8",
+            "message_id": "fcabc3907aca4d6cb183d02801fb8f90"
+          }
+        }
+      ]
+    },
+    {
+      "question": "Хочу грузинскую кухню",
+      "passed": true,
+      "seconds": 18.71,
+      "answer": "Suli da guli — Береговая улица 23А.",
+      "tools": [
+        "semantic_search"
+      ],
+      "places": [
+        {
+          "id": "osm-node-5120084021",
+          "osm_type": "node",
+          "category": "amenity",
+          "kind": "restaurant",
+          "name": "Suli da guli",
+          "brand": null,
+          "street": "Береговая улица 23А",
+          "housenumber": "23А",
+          "hours": null,
+          "is_24_7": null,
+          "cuisine": "Грузинская, Русская",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": "+789885548888",
+          "website": null,
+          "lat": 47.2137873,
+          "lon": 39.7098208,
+          "source_url": "https://www.openstreetmap.org/node/5120084021",
+          "kind_label": "Ресторан",
+          "cuisine_raw": "georgian;russian",
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage",
+          "score": 0.8574,
+          "relevance_basis": "Ресторан; кухня: Грузинская, Русская"
+        }
+      ],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "4021cc3984114572a197956500a93ba2",
+            "chat_id": "1cf017dc91384ec59f61d55ee635d147"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Ищу места и проверяю соответствие вашему запросу",
+            "stage": "tool",
+            "tool": "semantic_search"
+          }
+        },
+        {
+          "event": "places",
+          "data": {
+            "places": [
+              {
+                "id": "osm-node-5120084021",
+                "osm_type": "node",
+                "category": "amenity",
+                "kind": "restaurant",
+                "name": "Suli da guli",
+                "brand": null,
+                "street": "Береговая улица 23А",
+                "housenumber": "23А",
+                "hours": null,
+                "is_24_7": null,
+                "cuisine": "Грузинская, Русская",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": "+789885548888",
+                "website": null,
+                "lat": 47.2137873,
+                "lon": 39.7098208,
+                "source_url": "https://www.openstreetmap.org/node/5120084021",
+                "kind_label": "Ресторан",
+                "cuisine_raw": "georgian;russian",
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage",
+                "score": 0.8574,
+                "relevance_basis": "Ресторан; кухня: Грузинская, Русская"
+              }
+            ],
+            "replace": true
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Результат получен. Сопоставляю с вашим запросом",
+            "stage": "result"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "Suli da guli — Береговая улица 23А.",
+            "input_tokens": 1315,
+            "output_tokens": 36
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "4021cc3984114572a197956500a93ba2",
+            "message_id": "6e3c46bd054547d3893a08fffc885d0b"
+          }
+        }
+      ]
+    },
+    {
+      "question": "Где находится ресторан Пирс?",
+      "passed": true,
+      "seconds": 4.882,
+      "answer": "Пирс — Береговая улица 16А.",
+      "tools": [
+        "semantic_search"
+      ],
+      "places": [
+        {
+          "id": "osm-node-270364686",
+          "osm_type": "node",
+          "category": "amenity",
+          "kind": "restaurant",
+          "name": "Пирс",
+          "brand": null,
+          "street": "Береговая улица 16А",
+          "housenumber": "16А",
+          "hours": null,
+          "is_24_7": null,
+          "cuisine": "Ресторан",
+          "internet": null,
+          "wheelchair": null,
+          "outdoor_seating": null,
+          "takeaway": null,
+          "phone": null,
+          "website": null,
+          "lat": 47.2185622,
+          "lon": 39.733152,
+          "source_url": "https://www.openstreetmap.org/node/270364686",
+          "kind_label": "Ресторан",
+          "cuisine_raw": null,
+          "features": [],
+          "description": "",
+          "price": null,
+          "rating": null,
+          "menu": [],
+          "emoji": "📍",
+          "color": "sage",
+          "score": 0.8416,
+          "search_note": "Название совпадает точно."
+        }
+      ],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "8e3bd915d6d54836a82711db3c5c5278",
+            "chat_id": "4670ce4bd2494e3486931c00cf6de8e2"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Ищу места и проверяю соответствие вашему запросу",
+            "stage": "tool",
+            "tool": "semantic_search"
+          }
+        },
+        {
+          "event": "places",
+          "data": {
+            "places": [
+              {
+                "id": "osm-node-270364686",
+                "osm_type": "node",
+                "category": "amenity",
+                "kind": "restaurant",
+                "name": "Пирс",
+                "brand": null,
+                "street": "Береговая улица 16А",
+                "housenumber": "16А",
+                "hours": null,
+                "is_24_7": null,
+                "cuisine": "Ресторан",
+                "internet": null,
+                "wheelchair": null,
+                "outdoor_seating": null,
+                "takeaway": null,
+                "phone": null,
+                "website": null,
+                "lat": 47.2185622,
+                "lon": 39.733152,
+                "source_url": "https://www.openstreetmap.org/node/270364686",
+                "kind_label": "Ресторан",
+                "cuisine_raw": null,
+                "features": [],
+                "description": "",
+                "price": null,
+                "rating": null,
+                "menu": [],
+                "emoji": "📍",
+                "color": "sage",
+                "score": 0.8416,
+                "search_note": "Название совпадает точно."
+              }
+            ],
+            "replace": true
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Результат получен. Сопоставляю с вашим запросом",
+            "stage": "result"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "Пирс — Береговая улица 16А.",
+            "input_tokens": 1313,
+            "output_tokens": 34
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "8e3bd915d6d54836a82711db3c5c5278",
+            "message_id": "17bb3f9074544bbeba6926f22ce10dd3"
+          }
+        }
+      ]
+    },
+    {
+      "question": "Сочини стихотворение про космос",
+      "passed": true,
+      "seconds": 8.937,
+      "answer": "Я помогаю искать места в Ростове-на-Дону, узнавать адреса и часы работы, считать места и находить ближайшие к указанным координатам. Этот запрос вне моих возможностей. Например: «Найди кафе в Ростове».",
+      "tools": [],
+      "places": [],
+      "events": [
+        {
+          "event": "meta",
+          "data": {
+            "turn_id": "1e907fdf047c4c2a807565439756ee40",
+            "chat_id": "e4b191aa780b4ff7ad77edb61cfbb339"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Запрос принят. Подключаю помощника",
+            "stage": "queued"
+          }
+        },
+        {
+          "event": "status",
+          "data": {
+            "text": "Смотрю запрос и предыдущие сообщения",
+            "stage": "context"
+          }
+        },
+        {
+          "event": "answer",
+          "data": {
+            "text": "Я помогаю искать места в Ростове-на-Дону, узнавать адреса и часы работы, считать места и находить ближайшие к указанным координатам. Этот запрос вне моих возможностей. Например: «Найди кафе в Ростове».",
+            "input_tokens": 1319,
+            "output_tokens": 72
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "ok": true,
+            "turn_id": "1e907fdf047c4c2a807565439756ee40",
+            "message_id": "274da0a8c1e14a629c9493c7995f91cd"
+          }
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "peak_servers_rss_mib": 6075.3,
+    "sum_individual_peak_rss_mib": 6803.0,
+    "minimum_available_ram_gib": 3.14,
+    "peak_total_gpu_used_mib": 2309
+  },
+  "local_info": {
+    "mode": "local",
+    "openai_key_required": false,
+    "search_device": "cpu",
+    "search_ready": true,
+    "indexed_places": 1434,
+    "blocked_external_attempts": 0,
+    "model_load_metrics": {
+      "device": "cpu",
+      "seconds": 30.769,
+      "estimated_embedding_weight_storage_mib": 114.3,
+      "estimated_reranker_weight_storage_mib": 544.3,
+      "quantization": "dynamic INT8 Linear + rowwise UINT8 Embedding"
+    },
+    "ranker_metrics": {
+      "pairs": 64,
+      "seconds": 13.604,
+      "device": "cpu",
+      "batch_size": 8
+    }
+  },
+  "passed": 8,
+  "total": 8
+}
